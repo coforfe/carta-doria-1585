@@ -1,0 +1,25 @@
+(a) valores firmes: 9 palabras; pares en orden alfabético: 6 de 6 (100.0%); al azar se espera la mitad; p = 0.019860
+  A 3/3: 53 Argel, 78 cargo, 79 carta
+  L 1/1: gel parte, quol qual
+  N 1/1: 23= cosa, 24= cossarios
+  S 1/1: po liga, xe manera
+  entre series: 30 de 30 (100%)
+
+(b) lectores de genova1418: 33 palabras; pares en orden alfabético: 97 de 102 (95.1%); al azar se espera la mitad; p = 0.000010
+  A 21/21: 51 aqui, 55 armas, 57 assi, 77 cardenal, 84 catolico, 85 cauallos, 95 como
+  L 42/45: dul orden, fol Papa, ful para, nul principe, sole razones, vil resolucion, xal Rey, xel Reyna, xil reyno, yel Roma
+  M 4/6: com seruicio, hem Su Santidad, pum hereges, rum V.Md
+  N 15/15: 21= correo, 48= dinero, 58= Duque, 71= escudo, 78= estado, 99= Francia
+  S 15/15: Co gente, Ma instancia, quie lugares, sa mas, va mucho, xa muy
+  entre series: 411 de 426 (96%)
+
+(c) lectores de sfondrato1582: 11 palabras; pares en orden alfabético: 17 de 17 (100.0%); al azar se espera la mitad; p = 0.000220
+  L 10/10: ful para, hil pero, lol porque, xal Rey, xel Reyna
+  N 6/6: 58= Duque, 74= España, 78= estado, 92= Flandes
+  S 1/1: xa muy, yu negocio
+  entre series: 38 de 38 (100%)
+
+Lo mismo con la y como letra propia, la última antes de la z (rey, reyna y reyno van entonces detrás de resolucion):
+(a): 9 palabras; pares en orden alfabético: 6 de 6 (100.0%); al azar se espera la mitad; p = 0.019860
+(b): 33 palabras; pares en orden alfabético: 100 de 102 (98.0%); al azar se espera la mitad; p = 0.000010
+(c): 11 palabras; pares en orden alfabético: 17 de 17 (100.0%); al azar se espera la mitad; p = 0.000220

@@ -1,0 +1,18 @@
+# AGS, EST,LEG,1418,77 (PARES 3582510), imagen 1: Juan Andrea Doria a Felipe II, 21-12-1585. Copia v1, 2026-12-30, un lector (Claude), en el visor de PARES.
+# Notación: analisis/protocolo_transcripcion_v1.md. Quien copia conoce la clave publicada (Cg.12): no es una copia ciega.
+# 1.02: punto encima de 20 y de 18; el segundo puede ser mancha. 1.05: «o» con raya y círculo encima (anulada). 1.07: 19.'° anulado; sigue una T grande con punto encima. 1.10: cu y 29= con raya y círculo (anulados); el primer signo es como «ſı» con punto encima. 1.15: 16 emborronado.
+1.01 f: 9.' 2e ee p 10+ 18| 13e^ 7^ 26+ 18+ 21 18 11| 79 9. 22@' 8: 61=., 2.' 12e 27.
+1.02 2e 22e' 2. 9| 17 8 22+ f' 10| 20|: 11.^ 60| 18|:? 20e 4| 18+ 8 33e 19e' 14+ e. 20e
+1.03 ham 9.' 33e 14e^ 14. 2e 12. 11e, dul 7' 10. 2e 10| 5' 20+ 19+ 9+ 21' 2e cu 4|
+1.04 18+ 8 8 9., 2| 2. 2e 7; 1+ 8, 18' 12e, 10| 2. 20e 8 19+^ 14+ 7 19e* 8 7 10.* 17 20e
+1.05 7^ 14. 10e 21 o° m+ 8 Δ bel 12@ 7^ 7: 2e pam 14e 11+ 8 7: cu 29=.
+1.06 13e^ 12.' 2+ 10e 20e 10. 20e 4| 18+ 8 4e D. 17 4| 16+ 8 7 13| 20e 10.^
+1.07 2e^ 14| vel 11. 10e 12+ e+ 7 19e*' 8 hem 17 20e jom 19e 13e 19.'° t.: 18+ 7
+1.08 19e*' 2e 7; 1+ 8, 8 yel 61=., 21 Δ 6e' 14e 20e 13e 19+ 2+ 7 19e* 8 10+* 17
+1.09 14@ 18+ 7 19e* 8 9|, 6. 10.^ yu^ 12@ 23+ 9.^ lol 11. 19+, 18+ 7 19e* 2e 10|* 22|,
+1.10 si.? 17 20e 7: 7^ 14., 1| 10.* 22e 4| 18+ 8 9.^ 14| 2. va cu° 29=° 34| 1| 5. lol
+1.11 95 19.' va|^ 10|^ 2+ 3e 13e' 9+ 8^ 20e 19e 21 29e 9e' 9| 2| 2+ 8 9.' 7°
+1.12 f: 8, 9. 1+^ 12. 17 5' 20+ 19+ 2., 9| 2| 18e 16 20e 19e 7' 9@ 7' 34|' 14.
+1.13 9|' 7^ 14| 14e 25| 12| 13e 9+ 7' 2. 10e^ 20e 10.^ 12e, 10| 2.^ 8 20+ 7'
+1.14 10|^ 19@ 7 10e' 7' 9|, 6|, 12., 19e, 25e 13+ 6.^ 11. 10|^ 34| 14|' 95 7^ 22e
+1.15 11e^ 14e, 17 20e 22e 12e 16|? 18| 20e 11. 7^ 14@ 18+ 7 19e* jim? 7' 2+
