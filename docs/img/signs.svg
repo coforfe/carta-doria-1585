@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 260" width="900" height="260" font-family="Georgia, 'Times New Roman', serif" role="img" aria-label="11+ ni, 14e^ tes, m+ li, 54 armada, bel nuncio">
+<rect width="900" height="260" rx="10" fill="#fbf7ee"/>
+<g text-anchor="middle">
+<text x="95" y="112" font-size="54" fill="#1f3a5f">11</text>
+<path d="M127 98 h24 M140 86 v26" stroke="#b3541e" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="95" y="160" font-size="15" fill="#1f3a5f">11 = n</text>
+<text x="95" y="182" font-size="15" fill="#b3541e">cross = i</text>
+<text x="95" y="230" font-size="30" fill="#111">ni</text>
+<text x="273" y="112" font-size="54" fill="#1f3a5f">14</text>
+<path d="M303 100 h14 q12 -2 8 -12 q-8 -6 -11 6 l-4 18" stroke="#b3541e" stroke-width="4" stroke-linecap="round" fill="none"/>
+<path d="M263 60 L273 46 L283 60" stroke="#b3541e" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="273" y="160" font-size="15" fill="#1f3a5f">14 = t · hook = e</text>
+<text x="273" y="182" font-size="15" fill="#b3541e">angle above = s</text>
+<text x="273" y="230" font-size="30" fill="#111">tes</text>
+<text x="451" y="112" font-size="54" fill="#1f3a5f">m</text>
+<path d="M481 98 h24 M494 86 v26" stroke="#b3541e" stroke-width="4" stroke-linecap="round" fill="none"/>
+<text x="451" y="160" font-size="15" fill="#1f3a5f">letter: the one before, l</text>
+<text x="451" y="182" font-size="15" fill="#b3541e">cross = i</text>
+<text x="451" y="230" font-size="30" fill="#111">li</text>
+<text x="629" y="112" font-size="54" fill="#1f3a5f">54</text>
+<text x="629" y="160" font-size="15" fill="#1f3a5f">number without a mark</text>
+<text x="629" y="182" font-size="15" fill="#b3541e">= a whole word</text>
+<text x="629" y="230" font-size="30" fill="#111">armada</text>
+<text x="807" y="112" font-size="54" fill="#1f3a5f">bel</text>
+<text x="807" y="160" font-size="15" fill="#1f3a5f">syllable + l</text>
+<text x="807" y="182" font-size="15" fill="#b3541e">= a whole word</text>
+<text x="807" y="230" font-size="30" fill="#111">nuncio</text>
+</g></svg>

@@ -1,0 +1,55 @@
+1.01 el Conde de Oliuares escriuió una carta común al embaxador don Pedro
+1.02 de Mendoça y a mí, en la qual nos auisaua(l) que hauía presentido que
+1.03 Su Santidad con pretesto de poner orden en lo de la Inquisición de Génoua ha-
+1.04 uía acordado de embiar un perlado que asistiesse a ello, y que
+1.05 esto le olía a nuncio, pues el de [Venecia?] tenía el mismo [cuidado?];
+1.06 respondíle que lo que hauía hecho y hazía era que los
+1.07 desta República no le pidiessen a Su Santidad, y que tampoco se resoluie-
+1.08 ssen de embiar a Roma embaxador o agente que residiesse allí y
+1.09 tuuiesse a cargo los negocios públicos, porque no siruiesse de llama(r)-
+1.10 miento, y que el estorballo me hauía costado mucho trabajo, porque
+1.11 como son muchas las diferencias que se ofrecen cada día con
+1.12 el Arçobispo y Inquisidor, cada uez que se encuentran to-
+1.13 can esta tecla, pareciéndoles que los perlados a quien
+1.14 las suelen encargar, por ser clérigos, no las tratan como es me-
+1.15 nester, y que me pezaua que no estuuiesse también en mi
+2.01 mano el estorbar allá que Su Santidad de su motu propio, o
+2.02 so color de lo de la I(r)[n]quisición o con otro pretesto, no em-
+2.03 biasse persona sin que se le pidiesse acá; pero que biem sa-
+2.04 bía que los embaxadores que han ydo allá no lo hayían procurado;
+2.05 porque demás que no lleuauan esta [comissión?] en su instrucción, la qual yo ui,
+2.06 los conocía muy bien y sabía que no eran deste humor.
+2.07 después acá el Conde no ha escrito más sobre esta materia,
+2.08 aunque ha hauido cartas suyas, lo qual me haze esperar que no
+2.09 ha ya passado adelante esta su [sospecha?]; y lo que puedo aña-
+2.10 dir es que, en caso que Su Santidad se resuelua de embiar este
+2.11 perlado, haré todo lo que pudiere para que en ninguna manera le
+2.12 aceten y tengan como nuncio; y aunque no se puede prometer
+2.13 cosa cierta de los humores de acá, no desconfío, con el fauor
+2.14 que Vuestra Majestad me haze en todo, de tener tanta parte en el lugar
+2.15 que no lo recebirán por tal, o a lo menos a cabo de
+2.16 pocos días suplicarán a Su Santidad que le mande qui-
+2.17 tar, pues demás que no conuiene al seruicio de Vuestra Majestad que
+2.18 entre aquí nuncio, sería la perdición de la República; pero en
+2.19 caso que no aprouechen las diligencias que y[o] hizie(l)-
+2.20 re en esto, bien será que Vuestra Majestad mande resoluer si
+2.21 querrá que su embaxador les hable claro y haga(l) algún otro [officio?]
+2.22 de su parte, como a mí me parece que conuendría, pues
+2.23 no solo aquel lugar se ha conseruado siempre con el fauor de su
+2.24 Real Corona, pero nunca se ha permetido que entre en él [ministro?] de otro ⟨ne: sin leer⟩.
+3.01 muchas las que
+3.02 Vuestra Majestad tiene, son tan pocas las que son de seruicio, que sient[o] mucho
+3.03 el uer que se uan estragando las que lo son.
+3.04 Vasse confirmando la nueua del aparato grande de armada que
+3.05 se haze en(l) [Constantinopla?] para el año que uiene, y porque si salie-
+3.06 sse tan [grande?] como puede, la de(l) Vuestra Majestad no se halla en término
+3.07 de poder combatir, para algunas ocasiones de socorro y
+3.08 otras importería mucho el poder echar mano a las galeaças; y
+3.09 yo no puedo en esto hazer más de preuenir y acordallo al
+3.10 Virrey de(l) Nápoles, pero yo no so lo que hará sin orden precisa de
+3.11 Vuestra Majestad.
+
+palabras en cifra: 566; seguras: 557 (98.4%); probables: 8 (1.4%); sin leer: 1 (0.2%)
+códigos distintos: 51; {'seguro': 42, 'probable': 8, 'sin leer': 1}; origen {'N': 31, 'S': 14, 'C': 3, 'G': 2, 'D': 1}; veces que salen: 90
+
+el Conde de Oliuares escriuió una carta común al embaxador don Pedro de Mendoça y a mí, en la qual nos auisaua que hauía presentido que Su Santidad con pretesto de poner orden en lo de la Inquisición de Génoua hauía acordado de embiar un perlado que asistiesse a ello, y que esto le olía a nuncio, pues el de [Venecia?] tenía el mismo [cuidado?]; respondíle que lo que hauía hecho y hazía era que los desta República no le pidiessen a Su Santidad, y que tampoco se resoluiessen de embiar a Roma embaxador o agente que residiesse allí y tuuiesse a cargo los negocios públicos, porque no siruiesse de llamamiento, y que el estorballo me hauía costado mucho trabajo, porque como son muchas las diferencias que se ofrecen cada día con el Arçobispo y Inquisidor, cada uez que se encuentran tocan esta tecla, pareciéndoles que los perlados a quien las suelen encargar, por ser clérigos, no las tratan como es menester, y que me pezaua que no estuuiesse también en mi mano el estorbar allá que Su Santidad de su motu propio, o so color de lo de la Inquisición o con otro pretesto, no embiasse persona sin que se le pidiesse acá; pero que biem sabía que los embaxadores que han ydo allá no lo hayían procurado; porque demás que no lleuauan esta [comissión?] en su instrucción, la qual yo ui, los conocía muy bien y sabía que no eran deste humor. después acá el Conde no ha escrito más sobre esta materia, aunque ha hauido cartas suyas, lo qual me haze esperar que no ha ya passado adelante esta su [sospecha?]; y lo que puedo añadir es que, en caso que Su Santidad se resuelua de embiar este perlado, haré todo lo que pudiere para que en ninguna manera le aceten y tengan como nuncio; y aunque no se puede prometer cosa cierta de los humores de acá, no desconfío, con el fauor que Vuestra Majestad me haze en todo, de tener tanta parte en el lugar que no lo recebirán por tal, o a lo menos a cabo de pocos días suplicarán a Su Santidad que le mande quitar, pues demás que no conuiene al seruicio de Vuestra Majestad que entre aquí nuncio, sería la perdición de la República; pero en caso que no aprouechen las diligencias que yo hiziere en esto, bien será que Vuestra Majestad mande resoluer si querrá que su embaxador les hable claro y haga algún otro [officio?] de su parte, como a mí me parece que conuendría, pues no solo aquel lugar se ha conseruado siempre con el fauor de su Real Corona, pero nunca se ha permetido que entre en él [ministro?] de otro ⟨ne: sin leer⟩. muchas las que Vuestra Majestad tiene, son tan pocas las que son de seruicio, que siento mucho el uer que se uan estragando las que lo son. Vasse confirmando la nueua del aparato grande de armada que se haze en [Constantinopla?] para el año que uiene, y porque si saliesse tan [grande?] como puede, la de Vuestra Majestad no se halla en término de poder combatir, para algunas ocasiones de socorro y otras importería mucho el poder echar mano a las galeaças; y yo no puedo en esto hazer más de preuenir y acordallo al Virrey de Nápoles, pero yo no so lo que hará sin orden precisa de Vuestra Majestad.

@@ -1,0 +1,12 @@
+ 812  87.9%  sílaba: clave publicada
+  38   4.1%  código propuesto por otros por el sentido
+  35   3.8%  código nuevo, seguro
+  10   1.1%  sílaba: letra siguiente
+   9   1.0%  anulado
+   8   0.9%  código probable, de aquí
+   4   0.4%  código de la clave publicada
+   3   0.3%  sílaba: 25 (cl)
+   2   0.2%  código de CraigVG
+   2   0.2%  código de Dudout, carta con dos despachos
+   1   0.1%  código sin leer
+ 924         total

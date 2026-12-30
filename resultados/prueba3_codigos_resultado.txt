@@ -1,0 +1,50 @@
+códigos con propuesta alta o media: 47 de 51
+pares en orden alfabético: 1014 de 1078 (94.1%); p = 0.000010
+resultado: SÍ
+36	acá
+37	adelante
+42	allá
+47	año
+54	armada
+62	aunque
+79	carta
+93	comisión
+95	como
+16=	Constantinopla
+23=	cosa
+40=	después
+61=	embajador
+cu	Génova
+do	poderosa
+me	instrucción
+ne	príncipe
+qui	Senado
+re	manera
+si	llamamiento
+to	ministro
+tu	mismo
+va	mucho
+xo	Nápoles
+yu	negocios
+za	ninguna
+bal	nunca
+bel	nuncio
+dal	oficio
+dul	orden
+fal	otro
+gal	para que
+gel	parte
+hil	pero
+hol	nuncio
+lol	porque
+vel	República
+yel	Roma
+com	servicio
+dem	siempre
+ham	Su Santidad
+hem	Su Santidad
+jom	tampoco
+jum	tanta
+jum:	también
+quem	Virrey
+rum	Vuestra Majestad

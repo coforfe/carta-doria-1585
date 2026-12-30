@@ -1,0 +1,52 @@
+# Lectura v2, renglón a renglón, con las palabras separadas. {x} = palabra en código; lo que sigue pegado es su terminación escrita con las marcas.
+# [ ] = añadido por mí; ( ) = letra que sobra en el original; «-» al final: la palabra sigue en el renglón siguiente. Los signos anulados no están.
+1.01 el Conde de Oliuares escriuió una {79} común al {61=}or don Pedro
+1.02 de Mendoça y a mí, en la qual nos auisaua(l) que hauía presentido que
+1.03 {ham} con pretesto de poner {dul} en lo de la Inquisición de {cu} ha-
+1.04 uía acordado de embiar un perlado que asistiesse a ello, y que
+1.05 esto le olía a {bel}, pues el de {pam} tenía el {tu} {29=}o;
+1.06 respondíle que lo que hauía hecho y hazía era que los
+1.07 desta {vel} no le pidiessen a {hem}, y que {jom} se resoluie-
+1.08 ssen de embiar a {yel} {61=}or o agente que residiesse allí y
+1.09 tuuiesse a cargo los {yu}s públicos, {lol} no siruiesse de llama(r)-
+1.10 {si}o, y que el estorballo me hauía costado {va} trabajo, {lol}
+1.11 {95} son {va}as las diferencias que se ofrecen cada día con
+1.12 el Arçobispo y Inquisidor, cada uez que se encuentran to-
+1.13 can esta tecla, pareciéndoles que los perlados a quien
+1.14 las suelen encargar, por ser clérigos, no las tratan {95} es me-
+1.15 nester, y que me pezaua que no estuuiesse {jim} en mi
+2.01 mano el estorbar allá que {hem} de su motu propio, o
+2.02 so color de lo de la I(r)[n]quisición o con {fal} pretesto, no em-
+2.03 biasse {hol} sin que se le pidiesse {36}; {hil} que biem sa-
+2.04 bía que los {61=}ores que han ydo {42} no lo hayían procurado;
+2.05 {lol} demás que no lleuauan esta {93} en su {me}, la qual yo ui,
+2.06 los conocía muy bien y sabía que no eran deste humor.
+2.07 {40=} {36} el Conde no ha escrito más sobre esta materia,
+2.08 {62} ha hauido {79}s suyas, lo qual me haze esperar que no
+2.09 ha ya passado {37} esta su {fim}; y lo que puedo aña-
+2.10 dir es que, en caso que {hem} se resuelua de embiar este
+2.11 perlado, haré todo lo que pudiere {gal} en {za}a {re} le
+2.12 aceten y tengan {95} {bel}; y {62} no se puede prometer
+2.13 {23=} cierta de los humores de {36}, no desconfío, con el fauor
+2.14 que {rum} me haze en todo, de tener {jum}a {gel} en el {qui}
+2.15 que no lo recebirán por tal, o a lo menos a cabo de
+2.16 pocos días suplicarán a {ham} que le mande qui-
+2.17 tar, pues demás que no conuiene al {com} de {rum} que
+2.18 entre {51} {bel}, sería la perdición de la {vel}; {hil} en
+2.19 caso que no aprouechen las diligencias que y[o] hizie(l)-
+2.20 re en esto, bien será que {rum} mande resoluer si
+2.21 querrá que su {61=}or les hable claro y haga(l) algún {fal} {dal}
+2.22 de su {gel}, {95} a mí me parece que conuendría, pues
+2.23 no solo aquel {qui} se ha conseruado {dem} con el fauor de su
+2.24 Real Corona, {hil} {bal} se ha permetido que entre en él {to} de {fal} {ne}.
+3.01 {va}as las que
+3.02 {rum} tiene, son tan pocas las que son de {com}, que sient[o] {va}
+3.03 el uer que se uan estragando las que lo son.
+3.04 Vasse confirmando la nueua del aparato grande de {54} que
+3.05 se haze en(l) {16=} para el {47} que uiene, y {lol} si salie-
+3.06 sse tan {do} {95} puede, la de(l) {rum} no se halla en término
+3.07 de poder combatir, para algunas ocasiones de socorro y
+3.08 {fal}as importería {va} el poder echar mano a las galeaças; y
+3.09 yo no puedo en esto hazer más de preuenir y acordallo al
+3.10 {quem} de(l) {xo}, {hil} yo no so lo que hará sin {dul} precisa de
+3.11 {rum}.
