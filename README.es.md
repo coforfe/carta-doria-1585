@@ -9,7 +9,7 @@
 > - **La clave no es nuestra.** Es la cifra general de Felipe II de 1582, que reconstruyó **tttzqw** en Cyphersolver. Aquí se añaden 30 palabras en código: 22 seguras y 8 probables.
 > - **Hallazgo:** las palabras en código de esa cifra van en orden alfabético. Está comprobado con listas de otras personas.
 > - No hemos encontrado ninguna lectura anterior de esta carta ([límites](#límites)).
-> - **Falta** que lo revise una persona experta.
+> - Aviso en Cyphersolver: [5498](https://github.com/dbourdeau/cyphersolver/issues/5498). **Falta** que lo revise una persona experta.
 
 **Ir a:** [Contexto y personajes](#contexto-histórico-y-personajes) · [Qué dice](#qué-dice-en-español-y-en-inglés) · [La clave y el sistema](#la-clave-y-el-sistema-de-cifrado) · [Pruebas](#todas-las-pruebas-en-orden) · [Límites](#límites) · [Reproducirlo](#cómo-reproducirlo)
 
