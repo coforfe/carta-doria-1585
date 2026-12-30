@@ -1,0 +1,7 @@
+{
+ "prueba": 3,
+ "semilla": 20430003,
+ "prediccion": "Al menos el 80 % de los pares van en orden alfabético y p < 0,001.",
+ "la_refuta": "Menos del 80 % de los pares, o p igual o mayor que 0,001.",
+ "nota": "Escrita con la imagen 1 leída y sin abrir la cifra de las imágenes 2 y 3. El lector no sabrá de la hipótesis ni verá la forma de los códigos."
+}
