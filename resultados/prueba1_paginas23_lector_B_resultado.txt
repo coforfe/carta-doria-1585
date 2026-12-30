@@ -1,0 +1,76 @@
+{
+ "signos": 613,
+ "silabas_que_puntuan": 551,
+ "nota": -2.033,
+ "C": {
+  "media": -3.309,
+  "maximo": -2.788
+ },
+ "V": {
+  "media": -3.078,
+  "maximo": -2.321
+ },
+ "positivo": {
+  "p05": -2.575,
+  "media": -2.439
+ },
+ "umbral": -2.321,
+ "nota_sin_la_regla_de_la_letra": -2.018
+}
+signos con valor: 89.9%
+resultado: SÍ
+
+trozos leídos:
+meanoelestorbarallaque
+desumotupropioosocolordelodelairuisicionocon
+pretestonoembiasse
+sinqueselepidiessefu
+quebiemsabiaquelos
+esquehanido
+noloha
+anprocurado
+demasquenolleuauanesta
+ensulelaqualiouilosconociamuibienisabiaquenoerandestehumor
+fuelcondenohaescritomassobreestamateria
+hahauido
+suiasloqualmehazeesperarquenoha
+passado
+estasu
+iloquepuedoanadiresqueencasoque
+seresueluadeembiaresteperladoharetodoloquepudiere
+en
+teleacetenitengan
+i
+nosepuedeprometer
+ciertadeloshumoresdefunodesconfioconelfauorque
+mehazeentododetener
+enel
+quenolorecebiranportaloalomenosacabodepocosdiassuplicarana
+quelemandequitarpuesdemasquenoconuieneal
+de
+queentre
+serialaperdiciondela
+encasoquenoaprouechenlasdiligenciasqueihizielreenestobienseraque
+manderesoluersiquerraquesu
+leshableclaroihagalalgun
+desu
+amimeparecequeconuendriapuesnosoloaquel
+selhaconseruado
+conelfauordesurealcorona
+sehapermetidoqueentreenelbude
+me
+lasque
+tienesontanpocaslasquesonde
+quesient
+eluerqueseuanestragandolasquelosonuasseconfirmandolanueuadelaparatograndede
+quesehazeen
+parael
+queuienei
+sisaliessetan
+puedeladel
+nosehallaenterminodepodercombatirparaalgunasocasionesdesocorroi
+importeria
+elpoderecharmanoalasgaleacasiionopuedoenestohazermasdepreueniriacordalloal
+del
+ionosoloqueharasin
+precisade
